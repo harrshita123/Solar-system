@@ -1,0 +1,79 @@
+* {
+    margin: 0px;
+    padding: 0px;
+}
+
+.solar {
+    height: 100vh;
+    background-color: black;
+}
+
+.earth {
+    height: 100px;
+    width: 100px;
+    background-color: rgb(13, 203, 203);
+    border-radius: 50%;
+    position: relative;
+    top: 47%;
+    left: 39%;
+    text-align: center;
+    animation: rotate-earth 10s linear infinite;
+    display: flex;
+    justify-content: center;
+}
+
+.orbit {
+    height: 350px;
+    width: 350px;
+    border: 2px dashed white;
+    border-radius: 50%;
+    position: absolute;
+    top: 30%;
+    left: 30%;
+    animation: rotate-orbit 5s linear infinite;
+}
+
+.moon {
+    height: 80px;
+    width: 80px;
+    background-color: rgb(194, 200, 205);
+    border-radius: 50%;
+    text-align: center;
+    animation: rotate-moon 10s linear infinite;
+    display: flex;
+    justify-content: center;
+}
+
+@keyframes rotate-earth {
+    0% {
+        transform: rotate(0deg);
+    }
+
+    100% {
+        transform: rotate(360deg);
+    }
+
+}
+
+@keyframes rotate-orbit {
+    0% {
+        transform: rotate(0deg);
+    }
+
+    100% {
+        transform: rotate(360deg);
+    }
+
+}
+
+
+@keyframes rotate-moon {
+    0% {
+        transform: rotate(0deg);
+    }
+
+    100% {
+        transform: rotate(360deg);
+    }
+
+}
